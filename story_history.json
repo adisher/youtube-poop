@@ -3,13 +3,6 @@
     "date": "2026-10-19",
     "slot": "evening",
     "genre": "unlikely friendship",
-    "title": "The Toy Hospital's Missing Ingredient",
-    "premise": "Nell loses a bet to her twin, befriends a patched puppet at a hospital for broken toys, and discovers that caring\u2014not magic\u2014is the missing ingredient in a mending recipe."
-  },
-  {
-    "date": "2026-10-19",
-    "slot": "evening",
-    "genre": "unlikely friendship",
     "title": "Grandma's Skateboard Letter from the Whale",
     "premise": "A grandmother learning to skateboard in a whale\u2011village finds a future\u2011letter that reveals the true treasure is a cherished memory shared with a young skate\u2011kid."
   },
@@ -838,5 +831,12 @@
     "genre": "magical realism",
     "title": "The Robot Who Sneeze-Sang A Forest",
     "premise": "A robot gardener in a humming forest builds mismatched wings to wake a silent tree, but a ticklish wrong note makes him sneeze a seed that solves everything."
+  },
+  {
+    "date": "2026-11-28",
+    "slot": "evening",
+    "genre": "magical realism",
+    "title": "The Last Bus Wanted A Friend",
+    "premise": "After losing a bet to her twin, Mira waits at Earth's last bus stop with a broken music box and discovers the lonely fog driver only wants a friend."
   }
 ]
