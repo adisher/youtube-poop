@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-10-19",
-    "slot": "evening",
-    "genre": "unlikely friendship",
-    "title": "Grandma's Skateboard Letter from the Whale",
-    "premise": "A grandmother learning to skateboard in a whale\u2011village finds a future\u2011letter that reveals the true treasure is a cherished memory shared with a young skate\u2011kid."
-  },
-  {
     "date": "2026-10-20",
     "slot": "evening",
     "genre": "whimsical fantasy fable",
@@ -838,5 +831,12 @@
     "genre": "magical realism",
     "title": "The Last Bus Wanted A Friend",
     "premise": "After losing a bet to her twin, Mira waits at Earth's last bus stop with a broken music box and discovers the lonely fog driver only wants a friend."
+  },
+  {
+    "date": "2026-11-28",
+    "slot": "evening",
+    "genre": "magical realism",
+    "title": "The Rooftop Letter To Tomorrow",
+    "premise": "After losing a bet to her twin, a rooftop gardener in a megacity follows a letter addressed to the future and discovers the tiny helper tending her plants is her own future self."
   }
 ]
