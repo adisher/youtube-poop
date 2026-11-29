@@ -3,13 +3,6 @@
     "date": "2026-10-20",
     "slot": "evening",
     "genre": "whimsical fantasy fable",
-    "title": "The Train That Left Yesterday",
-    "premise": "A night-baking baker follows a stale train ticket into a laundromat station and trades her last midnight for a sunrise bun."
-  },
-  {
-    "date": "2026-10-20",
-    "slot": "evening",
-    "genre": "whimsical fantasy fable",
     "title": "The Bookshop That Learned to Fly",
     "premise": "When Mara the fox wishes for wings in a desert of glass, a mismatched pair makes her entire bookshop fly instead."
   },
@@ -838,5 +831,12 @@
     "genre": "magical realism",
     "title": "The Rooftop Letter To Tomorrow",
     "premise": "After losing a bet to her twin, a rooftop gardener in a megacity follows a letter addressed to the future and discovers the tiny helper tending her plants is her own future self."
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "evening",
+    "genre": "sweet, gentle love story",
+    "title": "The Captain Who Chose A Smile",
+    "premise": "An old ferry captain with a dream camera chooses to photograph a laundromat attendant's smile, and the small choice fills his blank dream with love."
   }
 ]
