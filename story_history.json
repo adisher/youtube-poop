@@ -3,13 +3,6 @@
     "date": "2026-10-20",
     "slot": "evening",
     "genre": "whimsical fantasy fable",
-    "title": "The Bookshop That Learned to Fly",
-    "premise": "When Mara the fox wishes for wings in a desert of glass, a mismatched pair makes her entire bookshop fly instead."
-  },
-  {
-    "date": "2026-10-20",
-    "slot": "evening",
-    "genre": "whimsical fantasy fable",
     "title": "The Compass That Found a Friend",
     "premise": "A homebound mapmaker follows a compass pointing toward what she needs, only to discover that a lonely storm-maker has been waiting for company."
   },
@@ -838,5 +831,12 @@
     "genre": "sweet, gentle love story",
     "title": "The Captain Who Chose A Smile",
     "premise": "An old ferry captain with a dream camera chooses to photograph a laundromat attendant's smile, and the small choice fills his blank dream with love."
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "evening",
+    "genre": "sweet, gentle love story",
+    "title": "The Janitor's Broken Weather Song",
+    "premise": "At a school where students practice tomorrow's weather, janitor Bea secretly repairs a broken music box with help from a quiet new teacher who is actually the school's weather-heart."
   }
 ]
