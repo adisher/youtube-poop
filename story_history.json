@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-10-21",
-    "slot": "evening",
-    "genre": "absurd comedy",
-    "title": "The Whale's Worst Gift Exchange",
-    "premise": "Tilly loses a bet to her twin and enters a whale village to deliver a broken music box, only to discover it is a hilariously unwanted gift for someone else."
-  },
-  {
-    "date": "2026-10-21",
     "slot": "afternoon",
     "genre": "cozy mystery with a clever reveal",
     "title": "The Umbrella That Made a Desert Bloom",
@@ -838,5 +831,12 @@
     "genre": "sweet, gentle love story",
     "title": "The Last Bus Stop's Sock Song",
     "premise": "At Earth's last bus stop, a boy who collects lost socks tries to fix a broken music box for June, but the socks solve it by tickling the gears into a silly song."
+  },
+  {
+    "date": "2026-11-30",
+    "slot": "evening",
+    "genre": "talking animal tale",
+    "title": "The Raccoon Who Bottled Dawn",
+    "premise": "A raccoon street violinist at a 2am laundromat must make a jar of bottled sunlight sing before dawn, while the laundromat cat secretly narrates."
   }
 ]
