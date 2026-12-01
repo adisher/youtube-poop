@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-10-21",
-    "slot": "evening",
-    "genre": "absurd comedy",
-    "title": "The Map That Conducted a City",
-    "premise": "A street violinist follows a child's map into a rooftop garden and accidentally conducts a chaotic citywide orchestra."
-  },
-  {
     "date": "2026-10-22",
     "slot": "evening",
     "genre": "folktale retold in a modern city",
@@ -838,5 +831,12 @@
     "genre": "bedtime-story myth about how something came to be",
     "title": "The Dragon Who Taught The Dark",
     "premise": "A nervous dragon aboard a never-stopping train must deliver a jar of bottled sunlight to his teacher, only to teach her how to giggle and create the first fireflies."
+  },
+  {
+    "date": "2026-12-01",
+    "slot": "evening",
+    "genre": "bedtime-story myth about how something came to be",
+    "title": "The Twin Who Found The First Echo",
+    "premise": "After losing a bet to her twin, Nima crosses a glass desert with a need-compass and discovers the voice that answers her is her own echo."
   }
 ]
