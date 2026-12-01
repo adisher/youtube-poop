@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-10-22",
-    "slot": "evening",
-    "genre": "folktale retold in a modern city",
-    "title": "The Tiny Knight Who Found No Door",
-    "premise": "A tiny rooftop knight finds a doorless key and learns the stranger who needs it is his family."
-  },
-  {
-    "date": "2026-10-22",
     "slot": "afternoon",
     "genre": "magical realism",
     "title": "The Kite Maker Who Photographed Dreams",
@@ -838,5 +831,12 @@
     "genre": "bedtime-story myth about how something came to be",
     "title": "The Twin Who Found The First Echo",
     "premise": "After losing a bet to her twin, Nima crosses a glass desert with a need-compass and discovers the voice that answers her is her own echo."
+  },
+  {
+    "date": "2026-12-01",
+    "slot": "evening",
+    "genre": "bedtime-story myth about how something came to be",
+    "title": "The Cloud Who Wanted To Be Mountain",
+    "premise": "A lonely cloud who wished to become a mountain finally does, and the first rain learns to sing."
   }
 ]
