@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-10-21",
-    "slot": "afternoon",
-    "genre": "cozy mystery with a clever reveal",
-    "title": "The Umbrella That Made a Desert Bloom",
-    "premise": "When Iona loses a bet and finds a rain-making umbrella in a desert of glass, a small choice to shelter a buried seed reveals the desert's forgotten garden."
-  },
-  {
-    "date": "2026-10-21",
     "slot": "evening",
     "genre": "absurd comedy",
     "title": "The Map That Conducted a City",
@@ -838,5 +831,12 @@
     "genre": "talking animal tale",
     "title": "The Raccoon Who Bottled Dawn",
     "premise": "A raccoon street violinist at a 2am laundromat must make a jar of bottled sunlight sing before dawn, while the laundromat cat secretly narrates."
+  },
+  {
+    "date": "2026-12-01",
+    "slot": "evening",
+    "genre": "bedtime-story myth about how something came to be",
+    "title": "The Dragon Who Taught The Dark",
+    "premise": "A nervous dragon aboard a never-stopping train must deliver a jar of bottled sunlight to his teacher, only to teach her how to giggle and create the first fireflies."
   }
 ]
