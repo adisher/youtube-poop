@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-10-22",
-    "slot": "evening",
-    "genre": "folktale retold in a modern city",
-    "title": "The Cat Who Drew The Mountain",
-    "premise": "A stray cat with a map follows a compass that points to need into a mountain observatory and learns the city is the real mountain."
-  },
-  {
     "date": "2026-10-23",
     "slot": "evening",
     "genre": "space exploration wonder",
@@ -838,5 +831,12 @@
     "genre": "hopeful science fiction",
     "title": "The Superhero Who Taught The Teacher",
     "premise": "A tired superhero on vacation at Earth's last bus stop shares a jar of bottled sunlight with a teacher who forgot how to shine, then teaches her to be the hero her students need."
+  },
+  {
+    "date": "2026-12-02",
+    "slot": "evening",
+    "genre": "hopeful science fiction",
+    "title": "The Snowman Who Drew Spring",
+    "premise": "A snowman on a megacity rooftop uses an un-erasable pencil to draw spring without melting, teaching his winter teacher to add life instead of erase it."
   }
 ]
