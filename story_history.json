@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-10-23",
-    "slot": "evening",
-    "genre": "space exploration wonder",
-    "title": "The Librarian Who Checked Out Tomorrow",
-    "premise": "A moon librarian checks out a book that doesn't exist yet and discovers her small choice can write the colony's next story."
-  },
-  {
     "date": "2026-10-24",
     "slot": "evening",
     "genre": "inventor's breakthrough",
@@ -838,5 +831,12 @@
     "genre": "epic adventure in miniature",
     "title": "The Drone Who Delivered Dawn",
     "premise": "A lost delivery drone at Earth's last bus stop chooses to open his jar of bottled sunlight, turning a frozen bus into the first dawn."
+  },
+  {
+    "date": "2026-12-03",
+    "slot": "evening",
+    "genre": "epic adventure in miniature",
+    "title": "The Snowman's Mismatched Wings",
+    "premise": "A snowman who refuses to melt at a school for future weather learns that his mismatched wings can fly when he folds them into a paper snowflake."
   }
 ]
