@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-10-23",
-    "slot": "afternoon",
-    "genre": "sweet, gentle love story",
-    "title": "She Sent The Deep Her Heart",
-    "premise": "A shy mail octopus in an underwater post office sends a love letter through a singing current, discovering the impossible magic was just a familiar heartbeat."
-  },
-  {
-    "date": "2026-10-23",
     "slot": "evening",
     "genre": "space exploration wonder",
     "title": "The Librarian Who Checked Out Tomorrow",
@@ -838,5 +831,12 @@
     "genre": "whimsical fantasy fable",
     "title": "The Twin Who Grew Tomorrow's Rain",
     "premise": "After losing a bet to his twin, Lio plants a glowing seed at a school for future weather, and its sneeze creates a cloud that rains upward."
+  },
+  {
+    "date": "2026-12-03",
+    "slot": "evening",
+    "genre": "epic adventure in miniature",
+    "title": "The Drone Who Delivered Dawn",
+    "premise": "A lost delivery drone at Earth's last bus stop chooses to open his jar of bottled sunlight, turning a frozen bus into the first dawn."
   }
 ]
