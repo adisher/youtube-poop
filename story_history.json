@@ -3,13 +3,6 @@
     "date": "2026-10-24",
     "slot": "evening",
     "genre": "inventor's breakthrough",
-    "title": "The Kite That Waited For Dawn",
-    "premise": "A kite maker learns that a moving island and a backwards clock were just waiting for someone to launch dawn."
-  },
-  {
-    "date": "2026-10-24",
-    "slot": "evening",
-    "genre": "inventor's breakthrough",
     "title": "The Seed That Woke The City",
     "premise": "A grandmother inventor releases a tiny glowing seed in a megacity rooftop garden, and learns the stranger who planted it is her family."
   },
@@ -838,5 +831,12 @@
     "genre": "epic adventure in miniature",
     "title": "The Baker Who Rang The Unringable Bell",
     "premise": "A night baker in a hospital for broken toys follows stolen crumbs to the bell nobody can ring and discovers its thief only wanted a friend."
+  },
+  {
+    "date": "2026-12-04",
+    "slot": "evening",
+    "genre": "underdog triumph",
+    "title": "The Cloud Who Mailed Yesterday",
+    "premise": "A tiny cloud clerk at an underwater post office becomes a mountain to deliver a ticket for a train that left yesterday, only to find the waiting stranger is her mother."
   }
 ]
