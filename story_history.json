@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-10-24",
-    "slot": "evening",
-    "genre": "inventor's breakthrough",
-    "title": "The Seed That Woke The City",
-    "premise": "A grandmother inventor releases a tiny glowing seed in a megacity rooftop garden, and learns the stranger who planted it is her family."
-  },
-  {
     "date": "2026-10-25",
     "slot": "evening",
     "genre": "heartwarming slice of life",
@@ -838,5 +831,12 @@
     "genre": "underdog triumph",
     "title": "The Cloud Who Mailed Yesterday",
     "premise": "A tiny cloud clerk at an underwater post office becomes a mountain to deliver a ticket for a train that left yesterday, only to find the waiting stranger is her mother."
+  },
+  {
+    "date": "2026-12-04",
+    "slot": "evening",
+    "genre": "underdog triumph",
+    "title": "The Baker Who Toasted A Star",
+    "premise": "A night baker in a junkyard full of fallen stars builds mismatched wings to send a cold star home, but the star's hiccup turns burnt crust into glowing crumbs that lift it."
   }
 ]
