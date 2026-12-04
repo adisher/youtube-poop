@@ -3,13 +3,6 @@
     "date": "2026-10-25",
     "slot": "evening",
     "genre": "heartwarming slice of life",
-    "title": "The Clock That Learned Bravery",
-    "premise": "A tiny knight in an underwater post office teaches a backwards clock to brave time so a hello can sail."
-  },
-  {
-    "date": "2026-10-25",
-    "slot": "evening",
-    "genre": "heartwarming slice of life",
     "title": "The Baker Who Stayed Up",
     "premise": "A nocturnal baker plants a glowing seed and learns the city's grumpiest night guard just wanted a friend."
   },
@@ -838,5 +831,12 @@
     "genre": "underdog triumph",
     "title": "The Baker Who Toasted A Star",
     "premise": "A night baker in a junkyard full of fallen stars builds mismatched wings to send a cold star home, but the star's hiccup turns burnt crust into glowing crumbs that lift it."
+  },
+  {
+    "date": "2026-12-04",
+    "slot": "evening",
+    "genre": "underdog triumph",
+    "title": "The Harbormaster Wanted A Friend",
+    "premise": "In a city built on giant turtles, an old ferry captain recovers a tiny glowing seed from a harbormaster who only wanted a friend, restoring the city's light."
   }
 ]
