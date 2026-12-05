@@ -3,13 +3,6 @@
     "date": "2026-10-25",
     "slot": "evening",
     "genre": "heartwarming slice of life",
-    "title": "The Baker Who Stayed Up",
-    "premise": "A nocturnal baker plants a glowing seed and learns the city's grumpiest night guard just wanted a friend."
-  },
-  {
-    "date": "2026-10-25",
-    "slot": "evening",
-    "genre": "heartwarming slice of life",
     "title": "The Bell Behind The Knot",
     "premise": "A lonely ferry keeper finds a silent bell and learns the missing sound was just a stubborn knot."
   },
@@ -838,5 +831,12 @@
     "genre": "underdog triumph",
     "title": "The Harbormaster Wanted A Friend",
     "premise": "In a city built on giant turtles, an old ferry captain recovers a tiny glowing seed from a harbormaster who only wanted a friend, restoring the city's light."
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "evening",
+    "genre": "time travel with a kind twist",
+    "title": "The Moon Librarian's Borrowed Dream",
+    "premise": "A moon librarian uses a dream camera to travel into yesterday's floating market to find a gift for a lonely boy, only to discover the dream he needs is her own kindness."
   }
 ]
