@@ -3,13 +3,6 @@
     "date": "2026-10-26",
     "slot": "evening",
     "genre": "cozy mystery with a clever reveal",
-    "title": "The Rooftop Bloom Of Yesterday",
-    "premise": "A rooftop gardener follows a lost train ticket into a hidden greenhouse and learns the real treasure was a memory."
-  },
-  {
-    "date": "2026-10-26",
-    "slot": "evening",
-    "genre": "cozy mystery with a clever reveal",
     "title": "The Fox Who Borrowed Wings",
     "premise": "A fox bookstall owner on a floating market follows mismatched wings through a cozy mystery to find the stranger who lost them was family."
   },
@@ -838,5 +831,12 @@
     "genre": "time travel with a kind twist",
     "title": "How A Boy Who Collects Lost Socks Saved A School For Future Weather",
     "premise": "A boy who collects lost socks in a school for future weather discovers a broken music box, and the ending loops back to the first line."
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "evening",
+    "genre": "time travel with a kind twist",
+    "title": "The Cat Who Returned Tuesday",
+    "premise": "A stray cat with a map follows a need-compass through a snowless Tuesday and discovers the tiny helper who guides him is the first snowflake that started the town's oldest kindness."
   }
 ]
