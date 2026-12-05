@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-10-25",
-    "slot": "evening",
-    "genre": "heartwarming slice of life",
-    "title": "The Bell Behind The Knot",
-    "premise": "A lonely ferry keeper finds a silent bell and learns the missing sound was just a stubborn knot."
-  },
-  {
     "date": "2026-10-26",
     "slot": "evening",
     "genre": "cozy mystery with a clever reveal",
@@ -838,5 +831,12 @@
     "genre": "time travel with a kind twist",
     "title": "The Moon Librarian's Borrowed Dream",
     "premise": "A moon librarian uses a dream camera to travel into yesterday's floating market to find a gift for a lonely boy, only to discover the dream he needs is her own kindness."
+  },
+  {
+    "date": "2026-12-05",
+    "slot": "evening",
+    "genre": "time travel with a kind twist",
+    "title": "How A Boy Who Collects Lost Socks Saved A School For Future Weather",
+    "premise": "A boy who collects lost socks in a school for future weather discovers a broken music box, and the ending loops back to the first line."
   }
 ]
