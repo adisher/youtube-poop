@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-10-27",
-    "slot": "evening",
-    "genre": "magical realism",
-    "title": "The Baker Who Baked Thunder",
-    "premise": "A nocturnal baker in a mountain observatory discovers that the lonely storm she meets is just waiting to befriend her."
-  },
-  {
-    "date": "2026-10-27",
     "slot": "afternoon",
     "genre": "epic adventure in miniature",
     "title": "The Snowman Who Stole Summer",
@@ -838,5 +831,12 @@
     "genre": "unlikely friendship",
     "title": "The Violinist Who Woke The Bell",
     "premise": "A street violinist on an island that moves every night discovers that a tiny brass moth and her last violin string can wake the bell nobody can ring."
+  },
+  {
+    "date": "2026-12-06",
+    "slot": "evening",
+    "genre": "unlikely friendship",
+    "title": "The Prototype Who Wound Backwards",
+    "premise": "A forgotten wind-up bee on a megacity rooftop befriends a backwards clock and gives up his only key to make the garden bloom forward."
   }
 ]
