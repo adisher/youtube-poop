@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-10-27",
-    "slot": "afternoon",
-    "genre": "epic adventure in miniature",
-    "title": "The Snowman Who Stole Summer",
-    "premise": "A tiny snowman who refuses to melt teams with a rain-controlling umbrella on one small choice that changes a glass city."
-  },
-  {
-    "date": "2026-10-27",
     "slot": "evening",
     "genre": "magical realism",
     "title": "The Captain Who Taught The Teacher",
@@ -838,5 +831,12 @@
     "genre": "unlikely friendship",
     "title": "The Prototype Who Wound Backwards",
     "premise": "A forgotten wind-up bee on a megacity rooftop befriends a backwards clock and gives up his only key to make the garden bloom forward."
+  },
+  {
+    "date": "2026-12-07",
+    "slot": "evening",
+    "genre": "whimsical fantasy fable",
+    "title": "The Mapmaker Who Drew The Bell Awake",
+    "premise": "A homebound mapmaker tries to map a floating market's unringable bell and accidentally draws a feather that tickles it into laughter."
   }
 ]
