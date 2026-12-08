@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-10-27",
-    "slot": "evening",
-    "genre": "magical realism",
-    "title": "The Captain Who Taught The Teacher",
-    "premise": "An old ferry captain with a keyless key teaches the new schoolteacher that Tuesday snow can sing."
-  },
-  {
     "date": "2026-10-28",
     "slot": "evening",
     "genre": "sweet, gentle love story",
@@ -838,5 +831,12 @@
     "genre": "whimsical fantasy fable",
     "title": "The Mapmaker Who Drew The Bell Awake",
     "premise": "A homebound mapmaker tries to map a floating market's unringable bell and accidentally draws a feather that tickles it into laughter."
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "evening",
+    "genre": "absurd comedy",
+    "title": "The Fox Who Gifted a Story",
+    "premise": "A fox bookshop keeper in a snowy town follows a compass to find a hidden friend and learns the true gift was his own kindness."
   }
 ]
