@@ -3,13 +3,6 @@
     "date": "2026-10-28",
     "slot": "evening",
     "genre": "sweet, gentle love story",
-    "title": "The Captain and the Sideways Key",
-    "premise": "Old ferry captain Mara wishes for a friend in her whale village, and her key with no door grants the wish sideways."
-  },
-  {
-    "date": "2026-10-28",
-    "slot": "evening",
-    "genre": "sweet, gentle love story",
     "title": "The Night Baker's Tuesday",
     "premise": "A nocturnal baker with a key that opens no door bakes a moon loaf in a town that snows every Tuesday and discovers love was just a warm hello."
   },
@@ -838,5 +831,12 @@
     "genre": "absurd comedy",
     "title": "The Fox Who Gifted a Story",
     "premise": "A fox bookshop keeper in a snowy town follows a compass to find a hidden friend and learns the true gift was his own kindness."
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "evening",
+    "genre": "absurd comedy",
+    "title": "The Day A Tired Superhero On Vacation Found A Pair Of Mismatched Wings",
+    "premise": "A tired superhero on vacation in a forest where the trees hum discovers a pair of mismatched wings, and the wish comes true sideways."
   }
 ]
