@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-10-28",
-    "slot": "evening",
-    "genre": "sweet, gentle love story",
-    "title": "The Drone That Delivered Love",
-    "premise": "A lost delivery drone follows a child's map to a moving island and learns the love note was a gift for the lighthouse keeper."
-  },
-  {
     "date": "2026-10-29",
     "slot": "evening",
     "genre": "talking animal tale",
@@ -838,5 +831,12 @@
     "genre": "absurd comedy",
     "title": "The Lint Ball Who Became A Mountain",
     "premise": "At 2am in a laundromat, a lint ball named Fuzz finds a letter addressed to the future asking for a mountain, and with one very small choice \u2014 stuffing himself into a lost sock \u2014 he becomes exactly that."
+  },
+  {
+    "date": "2026-12-08",
+    "slot": "evening",
+    "genre": "absurd comedy",
+    "title": "The Lighthouse Keeper Fixed Rain",
+    "premise": "Retired lighthouse keeper Milo runs a hospital for broken toys, where a rain-controlling umbrella rains indoors until he discovers it was always destined as a birthday gift for a lonely duck toy."
   }
 ]
