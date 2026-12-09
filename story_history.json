@@ -3,13 +3,6 @@
     "date": "2026-10-29",
     "slot": "evening",
     "genre": "talking animal tale",
-    "title": "The Shy Rabbit Who Photographed Snow",
-    "premise": "A shy rabbit astronaut uses a dream camera to photograph the Tuesday snow, discovers a dreaming star, and learns courage is a shared dream."
-  },
-  {
-    "date": "2026-10-29",
-    "slot": "evening",
-    "genre": "talking animal tale",
     "title": "The Tortoise and the Doorless Key",
     "premise": "A retired tortoise lighthouse keeper volunteers at a hospital for broken toys and discovers a key that opens no door, until she chooses to wind a broken heart instead."
   },
@@ -838,5 +831,12 @@
     "genre": "folktale retold in a modern city",
     "title": "The Keeper Who Cooked The Last Bus",
     "premise": "Retired lighthouse keeper Maren runs a soup stall at Earth's last bus stop, and discovers her grandmother's recipe is completed when she gives away her own last bowl."
+  },
+  {
+    "date": "2026-12-09",
+    "slot": "evening",
+    "genre": "folktale retold in a modern city",
+    "title": "The Prototype Who Winged The Bus Stop",
+    "premise": "Bolt, an inventor's forgotten prototype, finds mismatched wings at Earth's last bus stop and becomes the flying bus the night-shift city always needed."
   }
 ]
