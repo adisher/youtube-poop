@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-10-30",
-    "slot": "evening",
-    "genre": "bedtime-story myth about how something came to be",
-    "title": "The Last Bus Stop Sang",
-    "premise": "An inventor's forgotten lullaby engine at the last bus stop on Earth turns a key with no door into a song that carries memories home."
-  },
-  {
-    "date": "2026-10-30",
     "slot": "afternoon",
     "genre": "unlikely friendship",
     "title": "The Prototype Who Fixed A Song",
@@ -838,5 +831,12 @@
     "genre": "space exploration wonder",
     "title": "The Snowman Who Cooked Starlight",
     "premise": "Pico, a snowman aboard a star ship delivering comfort to a hospital for broken toys in orbit, discovers his missing soup ingredient is his own memory of first snow."
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "evening",
+    "genre": "space exploration wonder",
+    "title": "The Captain Who Sailed Inside Stars",
+    "premise": "Eighty-year-old ferry captain Nola docks inside a giant space whale, finds the village living in its belly, and uses a pair of mismatched wings to help it fly home among the stars."
   }
 ]
