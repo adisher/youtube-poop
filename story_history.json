@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-10-30",
-    "slot": "afternoon",
-    "genre": "unlikely friendship",
-    "title": "The Prototype Who Fixed A Song",
-    "premise": "A forgotten inventor's prototype repairs a broken music box in a toy hospital, only to learn the melody was a gift for a new friend."
-  },
-  {
-    "date": "2026-10-30",
     "slot": "evening",
     "genre": "bedtime-story myth about how something came to be",
     "title": "The Unsealed Future Letter",
@@ -838,5 +831,12 @@
     "genre": "space exploration wonder",
     "title": "The Captain Who Sailed Inside Stars",
     "premise": "Eighty-year-old ferry captain Nola docks inside a giant space whale, finds the village living in its belly, and uses a pair of mismatched wings to help it fly home among the stars."
+  },
+  {
+    "date": "2026-12-10",
+    "slot": "evening",
+    "genre": "space exploration wonder",
+    "title": "The Twin Who Drove To Mars",
+    "premise": "After losing a bet to her twin, Juno waits at Earth's last bus stop with a glowing seed for Mars, only to find the shuttle driver is Milo, who came to watch her plant it."
   }
 ]
