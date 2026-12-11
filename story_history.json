@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-10-31",
-    "slot": "afternoon",
-    "genre": "whimsical fantasy fable",
-    "title": "The Twin and the Bubble Bell",
-    "premise": "A twin who lost a bet must ring an unringable bell at an underwater post office, and his brother's teasing accidentally solves the puzzle."
-  },
-  {
-    "date": "2026-10-31",
     "slot": "evening",
     "genre": "hopeful science fiction",
     "title": "The Plane That Wound A Memory",
@@ -838,5 +831,12 @@
     "genre": "inventor's breakthrough",
     "title": "The Letter She Sent Tomorrow",
     "premise": "Shy astronaut inventor Nia runs a Moon hospital for broken toys and discovers her unsent letter to the future holds the memory that powers her healing invention."
+  },
+  {
+    "date": "2026-12-11",
+    "slot": "evening",
+    "genre": "inventor's breakthrough",
+    "title": "The Violinist Who Tuned The Rain",
+    "premise": "Street violinist Milo fixes a broken music box at a school for future weather and invents a way to play music with the rain itself."
   }
 ]
