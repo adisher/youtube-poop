@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-10-31",
-    "slot": "evening",
-    "genre": "hopeful science fiction",
-    "title": "The Vacation Hero Flew Sideways",
-    "premise": "A tired superhero on a turtle city finds mismatched wings and helps the migration by flying sideways instead of fighting crime."
-  },
-  {
-    "date": "2026-10-31",
     "slot": "afternoon",
     "genre": "whimsical fantasy fable",
     "title": "The Twin and the Bubble Bell",
@@ -838,5 +831,12 @@
     "genre": "inventor's breakthrough",
     "title": "The Hero Who Drew Vacation Help",
     "premise": "A tired superhero inventor on vacation at a 2am laundromat uses her un-erasable pencil to sketch a self-folding machine that finally folds her cape and her worries."
+  },
+  {
+    "date": "2026-12-11",
+    "slot": "evening",
+    "genre": "inventor's breakthrough",
+    "title": "The Letter She Sent Tomorrow",
+    "premise": "Shy astronaut inventor Nia runs a Moon hospital for broken toys and discovers her unsent letter to the future holds the memory that powers her healing invention."
   }
 ]
