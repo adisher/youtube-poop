@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-10-31",
-    "slot": "evening",
-    "genre": "hopeful science fiction",
-    "title": "The Plane That Wound A Memory",
-    "premise": "A paper airplane at a floating sky market winds a broken music box and discovers the melody is a lost childhood memory."
-  },
-  {
     "date": "2026-11-01",
     "slot": "evening",
     "genre": "epic adventure in miniature",
@@ -838,5 +831,12 @@
     "genre": "inventor's breakthrough",
     "title": "The Violinist Who Tuned The Rain",
     "premise": "Street violinist Milo fixes a broken music box at a school for future weather and invents a way to play music with the rain itself."
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "evening",
+    "genre": "heartwarming slice of life",
+    "title": "The Tiny Knight Who Photographed Dreams",
+    "premise": "Rue, a tiny knight in a town where it snows every Tuesday, uses her dream camera to show her frightened teacher that bravery is helping others."
   }
 ]
