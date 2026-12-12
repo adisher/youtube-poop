@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-11-01",
-    "slot": "evening",
-    "genre": "epic adventure in miniature",
-    "title": "The Matchbox Island That Sailed",
-    "premise": "A tiny sailor chases a lost harbor song across her drifting matchbox island."
-  },
-  {
-    "date": "2026-11-01",
     "slot": "afternoon",
     "genre": "absurd comedy",
     "title": "The Prototype Who Rained Sideways",
@@ -838,5 +831,12 @@
     "genre": "heartwarming slice of life",
     "title": "The Tiny Knight Who Photographed Dreams",
     "premise": "Rue, a tiny knight in a town where it snows every Tuesday, uses her dream camera to show her frightened teacher that bravery is helping others."
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "evening",
+    "genre": "heartwarming slice of life",
+    "title": "The Tiny Knight Who Rang Sunrise",
+    "premise": "Dot, the tiniest student knight at a school for future weather, rings the unreachable morning bell when her classmates\u2019 practice clouds gently lift her book tower just enough for a soft tap."
   }
 ]
