@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-11-01",
-    "slot": "afternoon",
-    "genre": "absurd comedy",
-    "title": "The Prototype Who Rained Sideways",
-    "premise": "A forgotten prototype in a star junkyard wishes for stardust rain and discovers sideways is the best direction."
-  },
-  {
-    "date": "2026-11-01",
     "slot": "evening",
     "genre": "epic adventure in miniature",
     "title": "The Cloud Who Wanted Stone",
@@ -838,5 +831,12 @@
     "genre": "heartwarming slice of life",
     "title": "The Tiny Knight Who Rang Sunrise",
     "premise": "Dot, the tiniest student knight at a school for future weather, rings the unreachable morning bell when her classmates\u2019 practice clouds gently lift her book tower just enough for a soft tap."
+  },
+  {
+    "date": "2026-12-12",
+    "slot": "evening",
+    "genre": "heartwarming slice of life",
+    "title": "The Violinist And The Humming Forest",
+    "premise": "Street violinist Mira enters a forest where trees hum, finds mismatched wings buried with a memory jar, and discovers the lost treasure is her grandmother's lullaby."
   }
 ]
