@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-01",
-    "slot": "evening",
-    "genre": "epic adventure in miniature",
-    "title": "The Cloud Who Wanted Stone",
-    "premise": "A tiny cloud on a migrating island straps on mismatched wings to become a mountain, only to learn mountains are clouds that stayed still."
-  },
-  {
     "date": "2026-11-02",
     "slot": "evening",
     "genre": "underdog triumph",
@@ -838,5 +831,12 @@
     "genre": "heartwarming slice of life",
     "title": "The Violinist And The Humming Forest",
     "premise": "Street violinist Mira enters a forest where trees hum, finds mismatched wings buried with a memory jar, and discovers the lost treasure is her grandmother's lullaby."
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "evening",
+    "genre": "cozy mystery with a clever reveal",
+    "title": "The Janitor Who Photographed Dreams",
+    "premise": "A secretive school janitor at a school for future weather uses a dream camera to catch missing storms and return them to classrooms before morning."
   }
 ]
