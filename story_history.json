@@ -3,13 +3,6 @@
     "date": "2026-11-02",
     "slot": "evening",
     "genre": "underdog triumph",
-    "title": "The Sock Boy And The Music Box",
-    "premise": "A sock collector at a broken-toy hospital fixes a silent music box with the simplest thing he owns."
-  },
-  {
-    "date": "2026-11-02",
-    "slot": "evening",
-    "genre": "underdog triumph",
     "title": "The Kite Maker Who Waited",
     "premise": "A kite maker in a windless glass desert discovers his tiny helper was the true hero all along."
   },
@@ -838,5 +831,12 @@
     "genre": "cozy mystery with a clever reveal",
     "title": "The Dragon Who Followed Socks",
     "premise": "A nervous dragon working the 2 a.m. laundromat shift follows a child's crayon map to find who leaves tiny socks, discovering the shy stranger is his aunt knitting for the whole family."
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "evening",
+    "genre": "cozy mystery with a clever reveal",
+    "title": "The Key With No Door",
+    "premise": "Seventy-eight-year-old Mabel learns to skateboard in a forest where the trees hum, finds a key with no door, and discovers her wish for adventure comes true sideways through a tiny oak door."
   }
 ]
