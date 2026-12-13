@@ -3,13 +3,6 @@
     "date": "2026-11-02",
     "slot": "evening",
     "genre": "underdog triumph",
-    "title": "The Slowest Library On The Moon",
-    "premise": "A slow moon librarian plants a glowing seed and turns his turtle into the city's brightest lighthouse."
-  },
-  {
-    "date": "2026-11-02",
-    "slot": "evening",
-    "genre": "underdog triumph",
     "title": "The Sock Boy And The Music Box",
     "premise": "A sock collector at a broken-toy hospital fixes a silent music box with the simplest thing he owns."
   },
@@ -838,5 +831,12 @@
     "genre": "cozy mystery with a clever reveal",
     "title": "The Janitor Who Photographed Dreams",
     "premise": "A secretive school janitor at a school for future weather uses a dream camera to catch missing storms and return them to classrooms before morning."
+  },
+  {
+    "date": "2026-12-13",
+    "slot": "evening",
+    "genre": "cozy mystery with a clever reveal",
+    "title": "The Dragon Who Followed Socks",
+    "premise": "A nervous dragon working the 2 a.m. laundromat shift follows a child's crayon map to find who leaves tiny socks, discovering the shy stranger is his aunt knitting for the whole family."
   }
 ]
