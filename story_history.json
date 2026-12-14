@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-02",
-    "slot": "evening",
-    "genre": "underdog triumph",
-    "title": "The Kite Maker Who Waited",
-    "premise": "A kite maker in a windless glass desert discovers his tiny helper was the true hero all along."
-  },
-  {
     "date": "2026-11-03",
     "slot": "evening",
     "genre": "time travel with a kind twist",
@@ -838,5 +831,12 @@
     "genre": "cozy mystery with a clever reveal",
     "title": "The Key With No Door",
     "premise": "Seventy-eight-year-old Mabel learns to skateboard in a forest where the trees hum, finds a key with no door, and discovers her wish for adventure comes true sideways through a tiny oak door."
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "evening",
+    "genre": "magical realism",
+    "title": "The Cat Who Rained Stars",
+    "premise": "A stray cat follows a map to a junkyard full of fallen stars, opens an umbrella that controls rain, and her sideways wish creates a dry roaming home for every stray."
   }
 ]
