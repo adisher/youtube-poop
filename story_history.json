@@ -3,13 +3,6 @@
     "date": "2026-11-03",
     "slot": "evening",
     "genre": "time travel with a kind twist",
-    "title": "The Astronaut Who Drew Clouds",
-    "premise": "A shy astronaut returns to her weather school to undo a mistake, only to discover her permanent mark was an act of kindness."
-  },
-  {
-    "date": "2026-11-03",
-    "slot": "evening",
-    "genre": "time travel with a kind twist",
     "title": "The Dragon Who Shared Sunlight",
     "premise": "A nervous dragon baking at the edge of the universe chases a thief who stole his bottled sunlight, only to learn the thief just wanted a friend to share the warmth."
   },
@@ -838,5 +831,12 @@
     "genre": "magical realism",
     "title": "The Violinist Who Taught The Doctor",
     "premise": "Street violinist Lina brings a broken toy rabbit to a midnight hospital for broken toys and teaches her mending teacher Bramble to listen first, waking the bell nobody can ring."
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "evening",
+    "genre": "magical realism",
+    "title": "The Tiny Knight Inside The Music Box",
+    "premise": "A tiny knight guarding a mountain observatory climbs inside a broken music box to wind up its lullaby, waking the stars and learning he has been narrated by the box itself all along."
   }
 ]
