@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-03",
-    "slot": "evening",
-    "genre": "time travel with a kind twist",
-    "title": "The Dragon Who Shared Sunlight",
-    "premise": "A nervous dragon baking at the edge of the universe chases a thief who stole his bottled sunlight, only to learn the thief just wanted a friend to share the warmth."
-  },
-  {
     "date": "2026-11-04",
     "slot": "evening",
     "genre": "unlikely friendship",
@@ -838,5 +831,12 @@
     "genre": "magical realism",
     "title": "The Tiny Knight Inside The Music Box",
     "premise": "A tiny knight guarding a mountain observatory climbs inside a broken music box to wind up its lullaby, waking the stars and learning he has been narrated by the box itself all along."
+  },
+  {
+    "date": "2026-12-15",
+    "slot": "evening",
+    "genre": "sweet, gentle love story",
+    "title": "The Glass Desert Compass",
+    "premise": "In a desert of glass, a forgotten prototype follows a compass that points to what he needs and discovers the helper who guided him home was his maker and his love all along."
   }
 ]
