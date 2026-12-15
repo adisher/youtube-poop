@@ -3,13 +3,6 @@
     "date": "2026-11-04",
     "slot": "evening",
     "genre": "unlikely friendship",
-    "title": "The Garden Thief Just Wanted Light",
-    "premise": "A robot gardener on a moving island catches a dream-camera thief who only wanted a friend to share the light."
-  },
-  {
-    "date": "2026-11-04",
-    "slot": "evening",
-    "genre": "unlikely friendship",
     "title": "The Ticket That Wished Sideways",
     "premise": "A clock girl in a turtle city finds a yesterday ticket and grants a friendship sideways."
   },
@@ -838,5 +831,12 @@
     "genre": "sweet, gentle love story",
     "title": "The Janitor Who Rang Goodbye Backwards",
     "premise": "School janitor Gus tends Earth's last bus stop and its unringable bell, wishing for an arrival instead of a goodbye, until his wish comes true sideways when a departing passenger hears her name and stays."
+  },
+  {
+    "date": "2026-12-15",
+    "slot": "evening",
+    "genre": "sweet, gentle love story",
+    "title": "The Bell That Rang On Tuesday",
+    "premise": "Retired lighthouse keeper June teaches new schoolteacher Oliver that the town's silent bell rings only when he stops forcing it and listens with her."
   }
 ]
