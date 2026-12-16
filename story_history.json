@@ -3,13 +3,6 @@
     "date": "2026-11-05",
     "slot": "evening",
     "genre": "whimsical fantasy fable",
-    "title": "The Umbrella That Wished Sideways",
-    "premise": "A school janitor's whispering umbrella grants a lonely wish sideways, turning rain into a friend."
-  },
-  {
-    "date": "2026-11-05",
-    "slot": "evening",
-    "genre": "whimsical fantasy fable",
     "title": "The Snow That Delivered Tomorrow",
     "premise": "A lost delivery drone in a town that always snows on Tuesdays opens a letter addressed to its future self and learns to deliver itself."
   },
@@ -838,5 +831,12 @@
     "genre": "talking animal tale",
     "title": "The Mouse Who Rode The Never-Stopping Train",
     "premise": "Shy mouse astronaut Mia rides a never-stopping star train carrying a key with no door, and discovers the key fits her own backpack lock and slows the train just enough to take her home."
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "evening",
+    "genre": "talking animal tale",
+    "title": "The Cloud Who Became a Mountain",
+    "premise": "Milo the pigeon helps his cloud friend Nimbus become a mountain above a rooftop garden, until a funny rainstorm grows a living mountain for him instead."
   }
 ]
