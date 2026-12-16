@@ -3,13 +3,6 @@
     "date": "2026-11-05",
     "slot": "evening",
     "genre": "whimsical fantasy fable",
-    "title": "The Snow That Delivered Tomorrow",
-    "premise": "A lost delivery drone in a town that always snows on Tuesdays opens a letter addressed to its future self and learns to deliver itself."
-  },
-  {
-    "date": "2026-11-05",
-    "slot": "evening",
-    "genre": "whimsical fantasy fable",
     "title": "The Laundromat Moon",
     "premise": "A night janitor at a 2am laundromat discovers lost dreams wash in, and a moon-shaped dream just wants a friend to spin its cradle."
   },
@@ -838,5 +831,12 @@
     "genre": "talking animal tale",
     "title": "The Cloud Who Became a Mountain",
     "premise": "Milo the pigeon helps his cloud friend Nimbus become a mountain above a rooftop garden, until a funny rainstorm grows a living mountain for him instead."
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "evening",
+    "genre": "talking animal tale",
+    "title": "The Kite Maker And The Broken Music Box",
+    "premise": "A kite maker in the last bus stop on Earth discovers a broken music box, and the wish comes true sideways."
   }
 ]
