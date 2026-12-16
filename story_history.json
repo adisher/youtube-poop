@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-04",
-    "slot": "evening",
-    "genre": "unlikely friendship",
-    "title": "The Ticket That Wished Sideways",
-    "premise": "A clock girl in a turtle city finds a yesterday ticket and grants a friendship sideways."
-  },
-  {
     "date": "2026-11-05",
     "slot": "evening",
     "genre": "whimsical fantasy fable",
@@ -838,5 +831,12 @@
     "genre": "sweet, gentle love story",
     "title": "The Bell That Rang On Tuesday",
     "premise": "Retired lighthouse keeper June teaches new schoolteacher Oliver that the town's silent bell rings only when he stops forcing it and listens with her."
+  },
+  {
+    "date": "2026-12-16",
+    "slot": "evening",
+    "genre": "talking animal tale",
+    "title": "The Mouse Who Rode The Never-Stopping Train",
+    "premise": "Shy mouse astronaut Mia rides a never-stopping star train carrying a key with no door, and discovers the key fits her own backpack lock and slows the train just enough to take her home."
   }
 ]
