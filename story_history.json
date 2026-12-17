@@ -3,13 +3,6 @@
     "date": "2026-11-06",
     "slot": "evening",
     "genre": "absurd comedy",
-    "title": "The Cat Who Grew Stardust",
-    "premise": "A stray cat with a star map digs up a glowing seed and accidentally solves the junkyard's star problem with a sunflower."
-  },
-  {
-    "date": "2026-11-06",
-    "slot": "evening",
-    "genre": "absurd comedy",
     "title": "The Girl Who Baked Time",
     "premise": "A clock-repairing baker at the edge of the universe finds a doorless key and learns the impossible fix was just bread."
   },
@@ -838,5 +831,12 @@
     "genre": "talking animal tale",
     "title": "How A Boy Who Collects Lost Socks Saved A Village Inside A Whale",
     "premise": "A boy who collects lost socks in a village inside a whale discovers a camera that photographs dreams, and the villain just wanted a friend."
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "evening",
+    "genre": "bedtime-story myth about how something came to be",
+    "title": "The Bakery That Baked a Bridge",
+    "premise": "At the universe's edge, a baker's tiny choice to bake mismatched wings into a loaf creates a luminous bridge that births a new constellation."
   }
 ]
