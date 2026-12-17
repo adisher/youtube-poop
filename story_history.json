@@ -3,13 +3,6 @@
     "date": "2026-11-06",
     "slot": "evening",
     "genre": "absurd comedy",
-    "title": "The Girl Who Baked Time",
-    "premise": "A clock-repairing baker at the edge of the universe finds a doorless key and learns the impossible fix was just bread."
-  },
-  {
-    "date": "2026-11-06",
-    "slot": "evening",
-    "genre": "absurd comedy",
     "title": "The Memory That Won The Bet",
     "premise": "A twin who lost a bet must wind a backwards clock on a turtle city and discovers the treasure is just a shared memory."
   },
@@ -838,5 +831,12 @@
     "genre": "bedtime-story myth about how something came to be",
     "title": "The Bakery That Baked a Bridge",
     "premise": "At the universe's edge, a baker's tiny choice to bake mismatched wings into a loaf creates a luminous bridge that births a new constellation."
+  },
+  {
+    "date": "2026-12-17",
+    "slot": "afternoon",
+    "genre": "unlikely friendship",
+    "title": "How A Stray Cat With A Map Saved An Underwater Post Office",
+    "premise": "A stray cat with a map in an underwater post office discovers a map drawn by a child, and the hero teaches the teacher."
   }
 ]
