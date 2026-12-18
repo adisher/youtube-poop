@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-11-07",
-    "slot": "evening",
-    "genre": "folktale retold in a modern city",
-    "title": "The Ticket She Kept For You",
-    "premise": "A mapmaker who never left home keeps a ticket for a train that left yesterday and learns her real quest is a gift for someone else."
-  },
-  {
-    "date": "2026-11-07",
     "slot": "afternoon",
     "genre": "magical realism",
     "title": "The Kite That Kept The Rain",
@@ -838,5 +831,12 @@
     "genre": "bedtime-story myth about how something came to be",
     "title": "Why the Stars Hum at Dusk",
     "premise": "A street violinist discovers the missing note that lets the night sky sing its first lullaby."
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "evening",
+    "genre": "hopeful science fiction",
+    "title": "The Day A Snowman Who Refuses To Melt Found A Jar Of Bottled Sunlight",
+    "premise": "A snowman who refuses to melt in a hospital for broken toys discovers a jar of bottled sunlight, and the impossible thing turns out to be simple."
   }
 ]
