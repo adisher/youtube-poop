@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-11-07",
-    "slot": "afternoon",
-    "genre": "magical realism",
-    "title": "The Kite That Kept The Rain",
-    "premise": "A rooftop kite maker's tiny choice to share her storm with an umbrella that controls rain makes one kite finally choose its own sky."
-  },
-  {
-    "date": "2026-11-07",
     "slot": "evening",
     "genre": "folktale retold in a modern city",
     "title": "The Whale Who Waited For Tomorrow",
@@ -838,5 +831,12 @@
     "genre": "hopeful science fiction",
     "title": "The Day A Snowman Who Refuses To Melt Found A Jar Of Bottled Sunlight",
     "premise": "A snowman who refuses to melt in a hospital for broken toys discovers a jar of bottled sunlight, and the impossible thing turns out to be simple."
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "afternoon",
+    "genre": "whimsical fantasy fable",
+    "title": "How A Kite Maker Saved A Desert Of Glass",
+    "premise": "A kite maker in a desert of glass discovers a pencil that can't erase, and the helper was the hero all along."
   }
 ]
