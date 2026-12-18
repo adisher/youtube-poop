@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-07",
-    "slot": "evening",
-    "genre": "folktale retold in a modern city",
-    "title": "The Whale Who Waited For Tomorrow",
-    "premise": "A retired superhero on vacation in a whale-shaped subway village opens a future letter and befriends the lonely phantom who just wanted a friend."
-  },
-  {
     "date": "2026-11-08",
     "slot": "evening",
     "genre": "space exploration wonder",
@@ -838,5 +831,12 @@
     "genre": "whimsical fantasy fable",
     "title": "How A Kite Maker Saved A Desert Of Glass",
     "premise": "A kite maker in a desert of glass discovers a pencil that can't erase, and the helper was the hero all along."
+  },
+  {
+    "date": "2026-12-18",
+    "slot": "evening",
+    "genre": "hopeful science fiction",
+    "title": "The Snowman Who Refuses To Melt And The Tiny Seed That Glows",
+    "premise": "A snowman who refuses to melt in a train that never stops discovers a tiny seed that glows, and the hero teaches the teacher."
   }
 ]
