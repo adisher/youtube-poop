@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-11-08",
-    "slot": "afternoon",
-    "genre": "sweet, gentle love story",
-    "title": "The Letter That Found Us",
-    "premise": "A lonely moon librarian reads a letter addressed to the future and learns love just needs a reply."
-  },
-  {
-    "date": "2026-11-08",
     "slot": "evening",
     "genre": "space exploration wonder",
     "title": "The Grandma Who Rode The Moon",
@@ -838,5 +831,12 @@
     "genre": "epic adventure in miniature",
     "title": "How A Street Violinist Saved A Desert Of Glass",
     "premise": "A street violinist in a desert of glass discovers a map drawn by a child, and the small choice changes everything."
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "evening",
+    "genre": "epic adventure in miniature",
+    "title": "The Mapmaker Who Never Left Home",
+    "premise": "A mapmaker who has never left her cottage follows a backwards-ticking clock to a hospital for broken toys, and discovers her stuffed fox helper was the true healer all along."
   }
 ]
