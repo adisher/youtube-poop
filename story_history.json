@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-11-08",
-    "slot": "evening",
-    "genre": "space exploration wonder",
-    "title": "The Box That Sang Back",
-    "premise": "A young comet mechanic repairs a broken music box in a desert of glass and learns the lost song that taught the stars to sing."
-  },
-  {
-    "date": "2026-11-08",
     "slot": "afternoon",
     "genre": "sweet, gentle love story",
     "title": "The Letter That Found Us",
@@ -838,5 +831,12 @@
     "genre": "hopeful science fiction",
     "title": "The Snowman Who Refuses To Melt And The Tiny Seed That Glows",
     "premise": "A snowman who refuses to melt in a train that never stops discovers a tiny seed that glows, and the hero teaches the teacher."
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "evening",
+    "genre": "epic adventure in miniature",
+    "title": "How A Street Violinist Saved A Desert Of Glass",
+    "premise": "A street violinist in a desert of glass discovers a map drawn by a child, and the small choice changes everything."
   }
 ]
