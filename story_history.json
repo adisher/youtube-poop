@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-08",
-    "slot": "evening",
-    "genre": "space exploration wonder",
-    "title": "The Grandma Who Rode The Moon",
-    "premise": "A grandmother learning to skateboard at a 2 a.m. orbital laundromat discovers the missing ingredient for her star recipe is the love she shares with a stranger who is family."
-  },
-  {
     "date": "2026-11-09",
     "slot": "evening",
     "genre": "inventor's breakthrough",
@@ -838,5 +831,12 @@
     "genre": "epic adventure in miniature",
     "title": "The Mapmaker Who Never Left Home",
     "premise": "A mapmaker who has never left her cottage follows a backwards-ticking clock to a hospital for broken toys, and discovers her stuffed fox helper was the true healer all along."
+  },
+  {
+    "date": "2026-12-19",
+    "slot": "evening",
+    "genre": "epic adventure in miniature",
+    "title": "The Snowman Who Refuses To Melt And The Jar Of Bottled Sunlight",
+    "premise": "A snowman who refuses to melt in a village inside a whale discovers a jar of bottled sunlight, and the last line reveals who has been telling the story."
   }
 ]
