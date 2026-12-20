@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-09",
-    "slot": "evening",
-    "genre": "inventor's breakthrough",
-    "title": "The Fox Who Borrowed Rain",
-    "premise": "A bookshop fox on a floating market builds mismatched wings from two books and learns the impossible invention was just reading."
-  },
-  {
     "date": "2026-11-10",
     "slot": "evening",
     "genre": "heartwarming slice of life",
@@ -838,5 +831,12 @@
     "genre": "underdog triumph",
     "title": "The Tiny Knight And The Ticket For A Train That Left Yesterday",
     "premise": "A tiny knight in a hospital for broken toys discovers a ticket for a train that left yesterday, and the small choice changes everything."
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "afternoon",
+    "genre": "folktale retold in a modern city",
+    "title": "The Girl Who Fixed Rush Hour",
+    "premise": "Clock repair girl Wren finds a tiny glowing seed inside the city's grand master clock and teaches its famous clockmaker that the stuck clock doesn't need fixing \u2014 it needs to grow."
   }
 ]
