@@ -3,13 +3,6 @@
     "date": "2026-11-09",
     "slot": "evening",
     "genre": "inventor's breakthrough",
-    "title": "The Knight Who Rang Bread",
-    "premise": "A tiny knight at the edge of the universe builds absurd bells to ring a silent bell, then discovers the impossible fix was just bread."
-  },
-  {
-    "date": "2026-11-09",
-    "slot": "evening",
-    "genre": "inventor's breakthrough",
     "title": "The Fox Who Borrowed Rain",
     "premise": "A bookshop fox on a floating market builds mismatched wings from two books and learns the impossible invention was just reading."
   },
@@ -838,5 +831,12 @@
     "genre": "epic adventure in miniature",
     "title": "The Snowman Who Refuses To Melt And The Jar Of Bottled Sunlight",
     "premise": "A snowman who refuses to melt in a village inside a whale discovers a jar of bottled sunlight, and the last line reveals who has been telling the story."
+  },
+  {
+    "date": "2026-12-20",
+    "slot": "evening",
+    "genre": "underdog triumph",
+    "title": "The Tiny Knight And The Ticket For A Train That Left Yesterday",
+    "premise": "A tiny knight in a hospital for broken toys discovers a ticket for a train that left yesterday, and the small choice changes everything."
   }
 ]
