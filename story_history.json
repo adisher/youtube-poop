@@ -3,13 +3,6 @@
     "date": "2026-11-10",
     "slot": "evening",
     "genre": "heartwarming slice of life",
-    "title": "The Drone Who Delivered Warmth",
-    "premise": "A lost delivery drone on a nightly-moving island learns that the simplest delivery is a warm cup of tea shared with a stranger."
-  },
-  {
-    "date": "2026-11-10",
-    "slot": "evening",
-    "genre": "heartwarming slice of life",
     "title": "The Violin That Rode The Tide",
     "premise": "A street violinist on a nightly-moving island keeps a warm ticket from yesterday and learns to play the island home."
   },
@@ -838,5 +831,12 @@
     "genre": "underdog triumph",
     "title": "The Fox Who Wrote Her Own Star",
     "premise": "A fox bookseller in a star-filled junkyard shares her last glowing seed with a lonely machine, turning a rival into a friend."
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "evening",
+    "genre": "time travel with a kind twist",
+    "title": "The Day A Cloud That Wants To Be A Mountain Found A Compass That Points To What You Need",
+    "premise": "A cloud that wants to be a mountain in a floating market discovers a compass that points to what you need, and the hero teaches the teacher."
   }
 ]
