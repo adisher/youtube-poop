@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-10",
-    "slot": "evening",
-    "genre": "heartwarming slice of life",
-    "title": "The Tuesday That Made Rain",
-    "premise": "A bus driver in a town that only snowed on Tuesdays uses his rain-control umbrella to give a child a gentle rainy memory instead of snow."
-  },
-  {
     "date": "2026-11-11",
     "slot": "evening",
     "genre": "cozy mystery with a clever reveal",
@@ -838,5 +831,12 @@
     "genre": "time travel with a kind twist",
     "title": "Tiny Knight Saves Time With Bread",
     "premise": "A tiny knight at the edge of the universe bakes a special loaf to fix a broken music box, rewriting time with kindness."
+  },
+  {
+    "date": "2026-12-21",
+    "slot": "evening",
+    "genre": "time travel with a kind twist",
+    "title": "The Fox Who Runs A Bookshop And The Pair Of Mismatched Wings",
+    "premise": "A fox who runs a bookshop in a desert of glass discovers a pair of mismatched wings, and the quest was a gift for someone else."
   }
 ]
