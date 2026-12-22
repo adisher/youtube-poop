@@ -3,13 +3,6 @@
     "date": "2026-11-11",
     "slot": "evening",
     "genre": "cozy mystery with a clever reveal",
-    "title": "The Boy Who Collected Yesterday",
-    "premise": "A boy who collects lost socks follows a vanished lucky sock into a star-junkyard and discovers a yesterday train ticket that wished sideways."
-  },
-  {
-    "date": "2026-11-11",
-    "slot": "evening",
-    "genre": "cozy mystery with a clever reveal",
     "title": "The Last Bus Stop Letter",
     "premise": "A retired lighthouse keeper at Earth's last bus stop must deliver a letter addressed to the future, only to discover it is meant for a teacher who needs his lighthouse lesson."
   },
@@ -838,5 +831,12 @@
     "genre": "time travel with a kind twist",
     "title": "The Fox Who Runs A Bookshop And The Pair Of Mismatched Wings",
     "premise": "A fox who runs a bookshop in a desert of glass discovers a pair of mismatched wings, and the quest was a gift for someone else."
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "evening",
+    "genre": "unlikely friendship",
+    "title": "The Snowman Who Refuses To Melt And The Umbrella That Controls Rain",
+    "premise": "A snowman who refuses to melt in a school for future weather discovers an umbrella that controls rain, and the problem solves itself in a funny way."
   }
 ]
