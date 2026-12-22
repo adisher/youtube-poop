@@ -3,13 +3,6 @@
     "date": "2026-11-11",
     "slot": "evening",
     "genre": "cozy mystery with a clever reveal",
-    "title": "The Last Bus Stop Letter",
-    "premise": "A retired lighthouse keeper at Earth's last bus stop must deliver a letter addressed to the future, only to discover it is meant for a teacher who needs his lighthouse lesson."
-  },
-  {
-    "date": "2026-11-11",
-    "slot": "evening",
-    "genre": "cozy mystery with a clever reveal",
     "title": "The Key That Opened A Heart",
     "premise": "At Earth's last bus stop, a robot gardener follows a stranger's doorless key and discovers it winds his lost twin awake."
   },
@@ -838,5 +831,12 @@
     "genre": "unlikely friendship",
     "title": "The Snowman Who Refuses To Melt And The Umbrella That Controls Rain",
     "premise": "A snowman who refuses to melt in a school for future weather discovers an umbrella that controls rain, and the problem solves itself in a funny way."
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "evening",
+    "genre": "unlikely friendship",
+    "title": "The Astronaut Who Found Snacks Onboard",
+    "premise": "A shy astronaut on an endless nebula train discovers a key that unlocks a snack compartment, turning a lonely ride into a warm friendship."
   }
 ]
