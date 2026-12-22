@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-11",
-    "slot": "evening",
-    "genre": "cozy mystery with a clever reveal",
-    "title": "The Key That Opened A Heart",
-    "premise": "At Earth's last bus stop, a robot gardener follows a stranger's doorless key and discovers it winds his lost twin awake."
-  },
-  {
     "date": "2026-11-12",
     "slot": "evening",
     "genre": "magical realism",
@@ -838,5 +831,12 @@
     "genre": "unlikely friendship",
     "title": "The Astronaut Who Found Snacks Onboard",
     "premise": "A shy astronaut on an endless nebula train discovers a key that unlocks a snack compartment, turning a lonely ride into a warm friendship."
+  },
+  {
+    "date": "2026-12-22",
+    "slot": "evening",
+    "genre": "unlikely friendship",
+    "title": "How A Twin Who Lost A Bet Saved A Mountain Observatory",
+    "premise": "A twin who lost a bet in a mountain observatory discovers a recipe missing one ingredient, and the ending loops back to the first line."
   }
 ]
