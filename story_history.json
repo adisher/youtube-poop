@@ -3,13 +3,6 @@
     "date": "2026-11-12",
     "slot": "evening",
     "genre": "magical realism",
-    "title": "The Whale That Swam To Yesterday",
-    "premise": "In a village inside a whale, a girl who collects lost socks turns a lost yesterday train ticket into a seat of kindness, and the missed train returns."
-  },
-  {
-    "date": "2026-11-12",
-    "slot": "evening",
-    "genre": "magical realism",
     "title": "The Gardener Who Stopped A Train",
     "premise": "A robot gardener aboard an endless train uses a dream camera to grow a flower from the passengers' dreams, and the bloom briefly stops the train so everyone can share one quiet wish."
   },
@@ -838,5 +831,12 @@
     "genre": "unlikely friendship",
     "title": "How A Twin Who Lost A Bet Saved A Mountain Observatory",
     "premise": "A twin who lost a bet in a mountain observatory discovers a recipe missing one ingredient, and the ending loops back to the first line."
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "evening",
+    "genre": "whimsical fantasy fable",
+    "title": "The Day An Inventor's Forgotten Prototype Found An Umbrella That Controls Rain",
+    "premise": "An inventor's forgotten prototype in an island that moves every night discovers an umbrella that controls rain, and the quest was a gift for someone else."
   }
 ]
