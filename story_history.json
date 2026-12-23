@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-12",
-    "slot": "evening",
-    "genre": "magical realism",
-    "title": "The Cat Who Delivered Tomorrow",
-    "premise": "A stray cat with a map delivers a letter to the future and discovers the letter has been narrating its own story."
-  },
-  {
     "date": "2026-11-13",
     "slot": "evening",
     "genre": "sweet, gentle love story",
@@ -838,5 +831,12 @@
     "genre": "whimsical fantasy fable",
     "title": "The Paper Airplane's Missing Spice",
     "premise": "A paper airplane soars across a megacity rooftop garden to deliver the missing spice for a neighbor's cake."
+  },
+  {
+    "date": "2026-12-23",
+    "slot": "evening",
+    "genre": "whimsical fantasy fable",
+    "title": "How A Delivery Drone That Got Lost Saved A Desert Of Glass",
+    "premise": "A delivery drone that got lost in a desert of glass discovers a bell nobody can ring, and the wish comes true sideways."
   }
 ]
