@@ -3,13 +3,6 @@
     "date": "2026-11-13",
     "slot": "evening",
     "genre": "sweet, gentle love story",
-    "title": "What The Crumb Thief Really Wanted",
-    "premise": "An old ferry captain crosses the last sea to a bakery at the edge of the universe, where a crumb-stealing stranger only wants a friend to help wind a broken song back to life."
-  },
-  {
-    "date": "2026-11-13",
-    "slot": "evening",
-    "genre": "sweet, gentle love story",
     "title": "The Shy Dragon's Missing Ingredient",
     "premise": "A shy rooftop dragon finally climbs down to ask the baker below for help, and learns the missing ingredient in his tea recipe is the memory they already share."
   },
@@ -838,5 +831,12 @@
     "genre": "absurd comedy",
     "title": "The Day A Tired Superhero On Vacation Found A Pencil That Can't Erase",
     "premise": "A tired superhero on vacation in a bakery at the edge of the universe discovers a pencil that can't erase, and the villain just wanted a friend."
+  },
+  {
+    "date": "2026-12-24",
+    "slot": "evening",
+    "genre": "absurd comedy",
+    "title": "The Night Baker's Weather Bread",
+    "premise": "A night baker at a weather school learns his apprentice has been secretly baking the real forecast."
   }
 ]
