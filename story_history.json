@@ -1,13 +1,6 @@
 [
   {
     "date": "2026-11-14",
-    "slot": "evening",
-    "genre": "talking animal tale",
-    "title": "What The Hedgehog Put In The Soup",
-    "premise": "A hedgehog janitor aboard a school train that never stops hunts a recipe's missing ingredient, only to learn the whole quest was a warm welcome left behind for a new girl."
-  },
-  {
-    "date": "2026-11-14",
     "slot": "afternoon",
     "genre": "time travel with a kind twist",
     "title": "The Girl Who Turned Back One Minute",
@@ -838,5 +831,12 @@
     "genre": "absurd comedy",
     "title": "The Cat Who Mapped a Whale",
     "premise": "A stray cat with a child's crayon map picks a door inside a sleeping whale village, and one small choice sends him sneezing home."
+  },
+  {
+    "date": "2026-12-25",
+    "slot": "evening",
+    "genre": "folktale retold in a modern city",
+    "title": "How A Boy Who Collects Lost Socks Saved A Desert Of Glass",
+    "premise": "A boy who collects lost socks in a desert of glass discovers a pencil that can't erase, and the stranger is family."
   }
 ]
