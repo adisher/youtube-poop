@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-14",
-    "slot": "evening",
-    "genre": "talking animal tale",
-    "title": "The Fox Who Poured Two Cups",
-    "premise": "A fox bookshop keeper in a glass desert hunts a recipe's missing ingredient and learns it was just a second cup for a stranger."
-  },
-  {
     "date": "2026-11-15",
     "slot": "evening",
     "genre": "bedtime-story myth about how something came to be",
@@ -838,5 +831,12 @@
     "genre": "folktale retold in a modern city",
     "title": "The Night Baker's Compass",
     "premise": "A night baker on a megacity rooftop garden follows a strange compass that points to what people need \u2014 until it points at her."
+  },
+  {
+    "date": "2026-12-25",
+    "slot": "evening",
+    "genre": "folktale retold in a modern city",
+    "title": "The Baker's Key That Opened Nothing",
+    "premise": "A midnight baker finds a key with no door, only to learn her cat has been quietly keeping the city's dawn alive."
   }
 ]
