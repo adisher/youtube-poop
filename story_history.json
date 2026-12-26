@@ -3,13 +3,6 @@
     "date": "2026-11-15",
     "slot": "evening",
     "genre": "bedtime-story myth about how something came to be",
-    "title": "The Snowman Who Refused To Melt",
-    "premise": "In a hospital where broken toys heal, a snowman refuses to melt long enough to deliver a letter a little girl wrote to her future self \u2014 and learns his stubborn cold was always a gift for someone else."
-  },
-  {
-    "date": "2026-11-15",
-    "slot": "evening",
-    "genre": "bedtime-story myth about how something came to be",
     "title": "Why The Moon Smells Like Laundry",
     "premise": "A robot gardener in a 2 a.m. laundromat tries to fly up and plant moonflowers, only to learn the dryers have been doing the flying all along."
   },
@@ -838,5 +831,12 @@
     "genre": "folktale retold in a modern city",
     "title": "The Baker's Key That Opened Nothing",
     "premise": "A midnight baker finds a key with no door, only to learn her cat has been quietly keeping the city's dawn alive."
+  },
+  {
+    "date": "2026-12-26",
+    "slot": "evening",
+    "genre": "space exploration wonder",
+    "title": "The Day A Nervous Dragon Found A Tiny Seed That Glows",
+    "premise": "A nervous dragon in a rooftop garden in a megacity discovers a tiny seed that glows, and the stranger is family."
   }
 ]
