@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-15",
-    "slot": "evening",
-    "genre": "bedtime-story myth about how something came to be",
-    "title": "The Knight Who Made The First Puddle",
-    "premise": "At Earth's last bus stop, the smallest knight swings a rain-controlling umbrella and wishes for the sky to weep, but his wish falls sideways into the very first puddle that ever held the stars."
-  },
-  {
     "date": "2026-11-16",
     "slot": "evening",
     "genre": "hopeful science fiction",
@@ -838,5 +831,12 @@
     "genre": "sweet, gentle love story",
     "title": "The Underwater Postmistress Who Never Left the Sea",
     "premise": "A mapmaker who has never left her cliff cottage falls in love, letter by letter, with the underwater postmistress whose mismatched wings can never fly."
+  },
+  {
+    "date": "2026-12-26",
+    "slot": "evening",
+    "genre": "space exploration wonder",
+    "title": "The Snowman Who Refuses To Melt And The Pencil That Can't Erase",
+    "premise": "A snowman who refuses to melt in a laundromat at 2am discovers a pencil that can't erase, and the hero teaches the teacher."
   }
 ]
