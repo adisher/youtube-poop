@@ -3,13 +3,6 @@
     "date": "2026-11-15",
     "slot": "evening",
     "genre": "bedtime-story myth about how something came to be",
-    "title": "Why The Moon Smells Like Laundry",
-    "premise": "A robot gardener in a 2 a.m. laundromat tries to fly up and plant moonflowers, only to learn the dryers have been doing the flying all along."
-  },
-  {
-    "date": "2026-11-15",
-    "slot": "evening",
-    "genre": "bedtime-story myth about how something came to be",
     "title": "The Knight Who Made The First Puddle",
     "premise": "At Earth's last bus stop, the smallest knight swings a rain-controlling umbrella and wishes for the sky to weep, but his wish falls sideways into the very first puddle that ever held the stars."
   },
@@ -838,5 +831,12 @@
     "genre": "space exploration wonder",
     "title": "The Day A Nervous Dragon Found A Tiny Seed That Glows",
     "premise": "A nervous dragon in a rooftop garden in a megacity discovers a tiny seed that glows, and the stranger is family."
+  },
+  {
+    "date": "2026-12-26",
+    "slot": "afternoon",
+    "genre": "sweet, gentle love story",
+    "title": "The Underwater Postmistress Who Never Left the Sea",
+    "premise": "A mapmaker who has never left her cliff cottage falls in love, letter by letter, with the underwater postmistress whose mismatched wings can never fly."
   }
 ]
