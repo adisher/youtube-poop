@@ -3,13 +3,6 @@
     "date": "2026-11-17",
     "slot": "evening",
     "genre": "epic adventure in miniature",
-    "title": "The Rain Thief Of The Glass Desert",
-    "premise": "A three-apples-tall street violinist crosses a glass desert to catch the tiny rain thief, only to find a lonely stranger who has never heard a song."
-  },
-  {
-    "date": "2026-11-17",
-    "slot": "evening",
-    "genre": "epic adventure in miniature",
     "title": "The Bell Only Lost Drones Ring",
     "premise": "A lost delivery drone brings one strange package to a hospital for broken toys and finds inside her own forgotten twin, the only one who can wake the silent bell."
   },
@@ -838,5 +831,12 @@
     "genre": "talking animal tale",
     "title": "The Mole Who Mapped The World From A Laundromat",
     "premise": "Marigold the mole has mapped every ocean and mountain from her armchair in a laundromat at 2am, but never left home \u2014 until a compass that points to what you need spins toward her own front door, and the impossible thing turns out to be sim"
+  },
+  {
+    "date": "2026-12-27",
+    "slot": "evening",
+    "genre": "inventor's breakthrough",
+    "title": "The Bell Frost Couldn't Ring",
+    "premise": "Frost the snowman, inventor and teacher at the school for future weather, builds a bell nobody can ring \u2014 until his own melt-proof invention teaches the head teacher what spring really means."
   }
 ]
