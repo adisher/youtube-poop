@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-16",
-    "slot": "evening",
-    "genre": "hopeful science fiction",
-    "title": "The Janitor Who Mailed Dreams",
-    "premise": "A school janitor who secretly runs an underwater post office for children's forgotten dreams discovers that the thief stealing her photographs is a lonely lanternfish carrying one empty frame."
-  },
-  {
     "date": "2026-11-17",
     "slot": "evening",
     "genre": "epic adventure in miniature",
@@ -838,5 +831,12 @@
     "genre": "inventor's breakthrough",
     "title": "How A Kite Maker Saved A School For Future Weather",
     "premise": "A kite maker in a school for future weather discovers a bell nobody can ring, and the stranger is family."
+  },
+  {
+    "date": "2026-12-27",
+    "slot": "afternoon",
+    "genre": "talking animal tale",
+    "title": "The Mole Who Mapped The World From A Laundromat",
+    "premise": "Marigold the mole has mapped every ocean and mountain from her armchair in a laundromat at 2am, but never left home \u2014 until a compass that points to what you need spins toward her own front door, and the impossible thing turns out to be sim"
   }
 ]
