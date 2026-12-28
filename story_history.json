@@ -3,13 +3,6 @@
     "date": "2026-11-17",
     "slot": "evening",
     "genre": "epic adventure in miniature",
-    "title": "The Day Rain Took A Nap",
-    "premise": "A retired lighthouse keeper teaching at a floating school for future weather hunts the source of a runaway drizzle, only to find a baby cloud using his rain-controlling umbrella as a nap spot."
-  },
-  {
-    "date": "2026-11-17",
-    "slot": "evening",
-    "genre": "epic adventure in miniature",
     "title": "The Key That Opened A Lullaby",
     "premise": "A mapmaker who has never left home follows her own map into a hospital for broken toys, where a key with no door opens a music box holding her grandmother's lullaby."
   },
@@ -838,5 +831,12 @@
     "genre": "heartwarming slice of life",
     "title": "The Drone That Delivered Tuesday's Snow",
     "premise": "A lost delivery drone crash-lands in a small town where it always snows on Tuesdays, and its compass leads it to the old weather teacher whose snow has gone grey \u2014 until the drone teaches her how to believe again."
+  },
+  {
+    "date": "2026-12-28",
+    "slot": "evening",
+    "genre": "heartwarming slice of life",
+    "title": "The Train Wrote a Letter",
+    "premise": "A mail sorter on a train that never stops tries to deliver a letter addressed to the future, only to learn the train wrote it to itself."
   }
 ]
