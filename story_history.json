@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-17",
-    "slot": "evening",
-    "genre": "epic adventure in miniature",
-    "title": "The Key That Opened A Lullaby",
-    "premise": "A mapmaker who has never left home follows her own map into a hospital for broken toys, where a key with no door opens a music box holding her grandmother's lullaby."
-  },
-  {
     "date": "2026-11-18",
     "slot": "evening",
     "genre": "underdog triumph",
@@ -838,5 +831,12 @@
     "genre": "heartwarming slice of life",
     "title": "The Train Wrote a Letter",
     "premise": "A mail sorter on a train that never stops tries to deliver a letter addressed to the future, only to learn the train wrote it to itself."
+  },
+  {
+    "date": "2026-12-29",
+    "slot": "evening",
+    "genre": "cozy mystery with a clever reveal",
+    "title": "How A Delivery Drone That Got Lost Saved A Train That Never Stops",
+    "premise": "A delivery drone that got lost in a train that never stops discovers a key with no door, and the villain just wanted a friend."
   }
 ]
