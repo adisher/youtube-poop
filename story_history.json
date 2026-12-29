@@ -3,13 +3,6 @@
     "date": "2026-11-18",
     "slot": "evening",
     "genre": "underdog triumph",
-    "title": "The Girl Who Fixed The Universe's Oven",
-    "premise": "At a bakery on the edge of the universe, the smallest clock-fixer restarts the great oven clock with one tiny glowing seed \u2014 and the last loaf confesses it told the whole tale."
-  },
-  {
-    "date": "2026-11-18",
-    "slot": "evening",
-    "genre": "underdog triumph",
     "title": "The Grandma Who Chased Yesterday's Train",
     "premise": "Seventy-eight-year-old Dot, mocked for learning to skateboard, races the train that left yesterday for the bakery at the universe's edge and catches it with one tiny extra push."
   },
@@ -838,5 +831,12 @@
     "genre": "cozy mystery with a clever reveal",
     "title": "How A Delivery Drone That Got Lost Saved A Train That Never Stops",
     "premise": "A delivery drone that got lost in a train that never stops discovers a key with no door, and the villain just wanted a friend."
+  },
+  {
+    "date": "2026-12-29",
+    "slot": "evening",
+    "genre": "cozy mystery with a clever reveal",
+    "title": "How A Snowman Who Refuses To Melt Saved A Forest Where The Trees Hum",
+    "premise": "A snowman who refuses to melt in a forest where the trees hum discovers a pencil that can't erase, and the ending loops back to the first line."
   }
 ]
