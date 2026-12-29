@@ -3,13 +3,6 @@
     "date": "2026-11-18",
     "slot": "evening",
     "genre": "underdog triumph",
-    "title": "The Grandma Who Chased Yesterday's Train",
-    "premise": "Seventy-eight-year-old Dot, mocked for learning to skateboard, races the train that left yesterday for the bakery at the universe's edge and catches it with one tiny extra push."
-  },
-  {
-    "date": "2026-11-18",
-    "slot": "evening",
-    "genre": "underdog triumph",
     "title": "What The Mismatched Wings Remembered",
     "premise": "A night baker in a star junkyard straps on mismatched wings to finally fly, only to discover the wings hold her grandmother's lost recipe \u2014 a memory that lifts her higher than flight ever could."
   },
@@ -838,5 +831,12 @@
     "genre": "cozy mystery with a clever reveal",
     "title": "How A Snowman Who Refuses To Melt Saved A Forest Where The Trees Hum",
     "premise": "A snowman who refuses to melt in a forest where the trees hum discovers a pencil that can't erase, and the ending loops back to the first line."
+  },
+  {
+    "date": "2026-12-29",
+    "slot": "evening",
+    "genre": "cozy mystery with a clever reveal",
+    "title": "The Tired Superhero On Vacation And The Bell Nobody Can Ring",
+    "premise": "A tired superhero on vacation in a school for future weather discovers a bell nobody can ring, and the wish comes true sideways."
   }
 ]
