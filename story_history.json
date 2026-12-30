@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-19",
-    "slot": "evening",
-    "genre": "time travel with a kind twist",
-    "title": "The Forgotten Bird That Woke The Stars",
-    "premise": "A forgotten wind-up prototype in a junkyard of fallen stars spends its last time-bending gear to be repaired by its maker, but the wish lands sideways and wakes every forgotten invention instead."
-  },
-  {
     "date": "2026-11-20",
     "slot": "evening",
     "genre": "unlikely friendship",
@@ -838,5 +831,12 @@
     "genre": "magical realism",
     "title": "The Moon Librarian and the Never-Stopping Train",
     "premise": "A lunar librarian discovers a magical train and a wish-granting umbrella that changes her lonely world in unexpected ways."
+  },
+  {
+    "date": "2026-12-30",
+    "slot": "evening",
+    "genre": "magical realism",
+    "title": "The Cloud Who Became a Mirage",
+    "premise": "A cloud dreaming of mountains finds an umbrella that makes rain, and the glass desert reflects him into a mirage mountain, solving his wish in a funny twist."
   }
 ]
