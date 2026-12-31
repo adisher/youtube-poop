@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-20",
-    "slot": "evening",
-    "genre": "unlikely friendship",
-    "title": "Who Sang On The Never-Stopping Train?",
-    "premise": "An old ferry captain hears a broken music box aboard a train that never stops, befriends the tiny bird guarding its key, and the little box itself confesses it told the whole tale."
-  },
-  {
     "date": "2026-11-21",
     "slot": "evening",
     "genre": "whimsical fantasy fable",
@@ -838,5 +831,12 @@
     "genre": "sweet, gentle love story",
     "title": "How A Retired Lighthouse Keeper Saved A Laundromat At 2am",
     "premise": "A retired lighthouse keeper in a laundromat at 2am discovers a recipe missing one ingredient, and the treasure was a memory."
+  },
+  {
+    "date": "2026-12-31",
+    "slot": "evening",
+    "genre": "sweet, gentle love story",
+    "title": "The Clock That Rewound First Hellos",
+    "premise": "A shy rooftop gardener finds an inventor's forgotten prototype clock that runs backwards, rewinding awkward moments until two lonely neighbors finally say hello."
   }
 ]
