@@ -3,13 +3,6 @@
     "date": "2026-11-21",
     "slot": "evening",
     "genre": "whimsical fantasy fable",
-    "title": "The Ticket To Yesterday's Nap",
-    "premise": "A tired superhero on vacation in a city built on giant turtles uses a ticket for yesterday's train to wish for rest, and the wish lands sideways, turning her cape into a cloud hammock that lets the whole city sleep safely."
-  },
-  {
-    "date": "2026-11-21",
-    "slot": "evening",
-    "genre": "whimsical fantasy fable",
     "title": "The Superhero Who Got A Backwards Letter",
     "premise": "A tired superhero on vacation at an underwater post office discovers a backwards clock is delivering an unsent letter from her future self, teaching her that rest is a heroic act."
   },
@@ -838,5 +831,12 @@
     "genre": "sweet, gentle love story",
     "title": "The Clock That Rewound First Hellos",
     "premise": "A shy rooftop gardener finds an inventor's forgotten prototype clock that runs backwards, rewinding awkward moments until two lonely neighbors finally say hello."
+  },
+  {
+    "date": "2027-01-01",
+    "slot": "evening",
+    "genre": "talking animal tale",
+    "title": "The Wind-Up Fox's Map for Ward Seven",
+    "premise": "A forgotten wind-up fox prototype in a hospital for broken toys finds a child's crayon map and follows it across the wards, believing it leads to his missing key \u2014 until he learns the quest was a gift meant for the bear nobody visits, and d"
   }
 ]
