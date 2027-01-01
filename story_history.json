@@ -1,12 +1,5 @@
 [
   {
-    "date": "2026-11-21",
-    "slot": "evening",
-    "genre": "whimsical fantasy fable",
-    "title": "The Clock That Made Turtles Sneeze",
-    "premise": "A clock-repair girl in a city riding giant turtles tries to fix the great town clock with an uneraseable pencil, and the jam only clears when her scribbles tickle the turtles into a synchronized sneeze."
-  },
-  {
     "date": "2026-11-22",
     "slot": "evening",
     "genre": "absurd comedy",
@@ -838,5 +831,12 @@
     "genre": "talking animal tale",
     "title": "The Cat Who Mailed Tomorrow",
     "premise": "A stray cat carrying a letter addressed to the future navigates a floating market with the help of a one-winged gull, only to discover the helper was the legendary courier all along."
+  },
+  {
+    "date": "2027-01-01",
+    "slot": "evening",
+    "genre": "talking animal tale",
+    "title": "The Pelican Who Photographed Dreams",
+    "premise": "A pelican mail courier at the underwater post office receives a camera that photographs dreams, and when a grumpy anglerfish steals it, he discovers the thief's dream is exactly his own."
   }
 ]
