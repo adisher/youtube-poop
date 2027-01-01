@@ -3,13 +3,6 @@
     "date": "2026-11-21",
     "slot": "evening",
     "genre": "whimsical fantasy fable",
-    "title": "The Superhero Who Got A Backwards Letter",
-    "premise": "A tired superhero on vacation at an underwater post office discovers a backwards clock is delivering an unsent letter from her future self, teaching her that rest is a heroic act."
-  },
-  {
-    "date": "2026-11-21",
-    "slot": "evening",
-    "genre": "whimsical fantasy fable",
     "title": "The Clock That Made Turtles Sneeze",
     "premise": "A clock-repair girl in a city riding giant turtles tries to fix the great town clock with an uneraseable pencil, and the jam only clears when her scribbles tickle the turtles into a synchronized sneeze."
   },
@@ -838,5 +831,12 @@
     "genre": "talking animal tale",
     "title": "The Wind-Up Fox's Map for Ward Seven",
     "premise": "A forgotten wind-up fox prototype in a hospital for broken toys finds a child's crayon map and follows it across the wards, believing it leads to his missing key \u2014 until he learns the quest was a gift meant for the bear nobody visits, and d"
+  },
+  {
+    "date": "2027-01-01",
+    "slot": "evening",
+    "genre": "talking animal tale",
+    "title": "The Cat Who Mailed Tomorrow",
+    "premise": "A stray cat carrying a letter addressed to the future navigates a floating market with the help of a one-winged gull, only to discover the helper was the legendary courier all along."
   }
 ]
