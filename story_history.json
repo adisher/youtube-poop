@@ -3,13 +3,6 @@
     "date": "2026-11-22",
     "slot": "evening",
     "genre": "absurd comedy",
-    "title": "How A Paper Airplane Caught The Last Bus",
-    "premise": "A paper airplane waiting at Earth's last bus stop tries to trade a jar of bottled sunlight for a ticket to Mars, only to discover the bus has other plans\u2014and the jar has been narrating all along."
-  },
-  {
-    "date": "2026-11-22",
-    "slot": "evening",
-    "genre": "absurd comedy",
     "title": "Who Told The Glass Desert Bet?",
     "premise": "After losing a bet, a twin crosses a glass desert in mismatched wings, until the goose admits it invented the whole story to get its feather back."
   },
@@ -838,5 +831,12 @@
     "genre": "talking animal tale",
     "title": "The Pelican Who Photographed Dreams",
     "premise": "A pelican mail courier at the underwater post office receives a camera that photographs dreams, and when a grumpy anglerfish steals it, he discovers the thief's dream is exactly his own."
+  },
+  {
+    "date": "2027-01-02",
+    "slot": "evening",
+    "genre": "bedtime-story myth about how something came to be",
+    "title": "How the Junkyard Stars Learned to Shine",
+    "premise": "A robot gardener tending a junkyard of dead stars plants a mysterious letter addressed to the future and grows the sky's first new star."
   }
 ]
